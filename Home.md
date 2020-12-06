@@ -5,8 +5,10 @@ What I would like is a way to write a test that just focuses on its central acti
 
 It seems obvious that the infrastructure for this system would be useful in a number of other contexts, and so I started this project.
 
+```mermaid
 graph TD
 A[Hard] -->|Text| B(Round)
 B --> C{Decision}
 C -->|One| D[Result 1]
 C -->|Two| E[Result 2]
+```
