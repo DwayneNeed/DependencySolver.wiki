@@ -10,8 +10,8 @@ In our proposed system here, we envision the test cases as blocks of code that p
 
 Let's take a moment to define the basic concepts:
 
-* Resource
-  A resource is an object that flows through the graph of transforms.  The lifetime if this object begins at the entry of the graph and ends at the exit of the graph.
+*  Resource
+   A resource is an object that flows through the graph of transforms.  The lifetime if this object begins at the entry of the graph and ends at the exit of the graph.
 * Predicate
   A predicate is a statement about the resource.  Predicates are expressed declaratively so that they can be reasoned about via static analysis, but they also are evaluated and validated at runtime to ensure correctness.
 * Transform
